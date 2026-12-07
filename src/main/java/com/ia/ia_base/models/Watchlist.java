@@ -1,19 +1,19 @@
 package com.ia.ia_base.models;
 
-public class Watchlists {
+public class Watchlist {
     private int id;
     private String name;
     private int userId;
 
-    public Watchlists(int id, String name, int userId) {
+    public Watchlist(int id, String name, int userId) {
         this.id = id;
         this.name = name;
         this.userId = userId;
     }
 
-    public Watchlists() {}
+    public Watchlist() {}
 
-    public int getWatchlistId() {
+    public int getId() {
         return id;
     }
 

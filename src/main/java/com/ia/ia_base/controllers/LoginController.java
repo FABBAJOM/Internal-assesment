@@ -61,14 +61,14 @@ public class LoginController extends BaseController {
             SessionManager.getInstance().setCurrentUser(user);
 
             // Switch to the Events screen in the same window
-            changeScene("views/EventsView.fxml");
+            changeScene("views/DashboardView.fxml");
             if (stage != null) {
-                stage.setTitle("Events App - My Events");
+                stage.setTitle("Dashboard");
                 stage.setResizable(true);    // Allow resizing and maximising
-                stage.setMinWidth(700);      // Prevent the window from becoming too narrow
-                stage.setMinHeight(500);     // Prevent the window from becoming too short
-                stage.setWidth(950);         // Default opening size
-                stage.setHeight(650);
+                stage.setMinWidth(1600);      // Prevent the window from becoming too narrow
+                stage.setMinHeight(900);     // Prevent the window from becoming too short
+                stage.setWidth(1600);         // Default opening size
+                stage.setHeight(900);
             }
 
         } catch (SQLException e) {

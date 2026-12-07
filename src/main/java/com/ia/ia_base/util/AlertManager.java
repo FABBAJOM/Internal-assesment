@@ -58,5 +58,9 @@ public class AlertManager {
         return showConfirmation("Confirmation", "Delete Record", 
                               "Are you sure you want to delete: " + itemName + "?");
     }
+
+    public static boolean confirmExit() {
+        return false;
+    }
 }
 

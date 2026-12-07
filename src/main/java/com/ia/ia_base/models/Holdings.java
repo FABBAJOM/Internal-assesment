@@ -1,38 +1,39 @@
 package com.ia.ia_base.models;
 
-public class Portfolio {
-    private int portfolioId;
-    private String portfolioName;
+public class Holdings {
+    private int id;
+    private String name;
     private int userId;
 
-    public Portfolio(int portfolioId, String portfolioName, int userId) {
-        this.portfolioId = portfolioId;
-        this.portfolioName = portfolioName;
+    public Holdings(int id, String name, int userId) {
+        this.id = id;
+        this.name = name;
         this.userId = userId;
     }
 
-    public int getPortfolioId() {
-        return portfolioId;
+    public Holdings() {}
+
+    public int getId() {
+        return id;
     }
 
-    public String getPortfolioName() {
-        return portfolioName;
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
     }
 
     public int getUserId() {
         return userId;
     }
 
-    public void setPortfolioId(int portfolioId) {
-        this.portfolioId = portfolioId;
-    }
-
-    public void setPortfolioName(String portfolioName) {
-        this.portfolioName = portfolioName;
-    }
-
     public void setUserId(int userId) {
         this.userId = userId;
     }
-
 }

@@ -2,23 +2,27 @@ package com.ia.ia_base.models;
 
 import java.util.Date;
 
-public class PortfolioItems {
-    private int portfolioItemsId;
+public class HoldingItems {
+    private int id;
     private String tickerSymbol;
     private float quantity;
     private float buyPrice;
     private Date purchaseDate;
+    private int holdingsID;
 
-    public PortfolioItems(int portfolioItemsId, String tickerSymbol, float quantity, float buyPrice, Date purchaseDate) {
-        this.portfolioItemsId = portfolioItemsId;
+    public HoldingItems(int id, String tickerSymbol, float quantity, float buyPrice, Date purchaseDate, int holdingsID) {
+        this.id = id;
         this.tickerSymbol = tickerSymbol;
         this.quantity = quantity;
         this.buyPrice = buyPrice;
         this.purchaseDate = purchaseDate;
+        this.holdingsID = holdingsID;
     }
 
-    public int getPortfolioItemsId() {
-        return portfolioItemsId;
+    public HoldingItems() {}
+
+    public int getId() {
+        return id;
     }
 
     public String getTickerSymbol() {
@@ -37,8 +41,12 @@ public class PortfolioItems {
         return purchaseDate;
     }
 
-    public void setPortfolioItemsId(int portfolioItemsId) {
-        this.portfolioItemsId = portfolioItemsId;
+    public int getHoldingsId() {
+        return holdingsID;
+    }
+
+    public void setId(int id) {
+        this.id = id;
     }
 
     public void setTickerSymbol(String tickerSymbol) {
@@ -55,5 +63,9 @@ public class PortfolioItems {
 
     public void setPurchaseDate(Date purchaseDate) {
         this.purchaseDate = purchaseDate;
+    }
+
+    public void setholdingsID(int holdingsID) {
+        this.holdingsID = holdingsID;
     }
 }

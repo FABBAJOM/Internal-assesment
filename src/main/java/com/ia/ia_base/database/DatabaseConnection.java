@@ -37,9 +37,9 @@ public class DatabaseConnection {
     static {
         Properties env = loadEnvFile();
         DB_URL      = env.getProperty("DB_URL",      "jdbc:mysql://localhost:3306/");
-        DB_NAME     = env.getProperty("DB_NAME",     "");
-        DB_USER     = env.getProperty("DB_USER",     "");
-        DB_PASSWORD = env.getProperty("DB_PASSWORD", "");
+        DB_NAME     = env.getProperty("DB_NAME",     "Internal_Assessment");
+        DB_USER     = env.getProperty("DB_USER",     "root");
+        DB_PASSWORD = env.getProperty("DB_PASSWORD", "Malakgoes1");
     }
 
     private DatabaseConnection() {
